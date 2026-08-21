@@ -1,0 +1,31 @@
+client_company: Clay
+icp_name: "Fast, Visible ROI Under Pressure — Agency Founders"
+selected_from:
+  pqs: "PQS 3 — Proving fast, visible ROI under time/budget pressure"
+  persona: "Founder / CEO (RevOps/GTM agency)"
+  segment: "RevOps/GTM Consultancies & Agencies"
+selected_at: 2026-08-20
+
+persona:
+  primary_title: "Founder"
+  title_synonyms: ["CEO", "Managing Partner", "Co-Founder"]
+  message_angle: "See booked meetings in week one, not month two."
+
+hard_filters:  # must match — a candidate missing any of these is not a fit
+  job_titles: ["Founder", "CEO", "Managing Partner", "Co-Founder"]
+  industries_in: ["Business Consulting and Services", "Marketing Services"]  # closest Prospeo matches for GTM/RevOps consultancies and agencies — no exact "RevOps agency" category exists
+  industries_out: []
+  headcount_min: 3
+  headcount_max: 150  # agencies in this segment range from small independent shops to established firms; upper bound excludes large traditional consultancies (Accenture-scale) that are a different buyer entirely
+  countries: ["US", "CA", "GB"]
+  states: []
+  excluded_domains: ["growthenginex.com", "workflows.io"]  # named direct competitor agencies from market research — placeholder domains, confirm actual URLs before list-building
+
+soft_preferences:  # nice-to-have — record but never filter on these
+  triggers: ["new_client_signed", "job_posting_for_gtm_engineer_or_automation_role", "agency_website_relaunch_signal"]
+  revenue_band: "not applicable — agencies are sized by headcount/client count, not ARR, in this segment"
+  personas_to_prioritize: ["Founder/CEO over Head of Delivery for initial outreach — full budget authority and fastest decision speed per the prioritization matrix"]
+
+legal:
+  banned_words: []
+  regulated_industry: false

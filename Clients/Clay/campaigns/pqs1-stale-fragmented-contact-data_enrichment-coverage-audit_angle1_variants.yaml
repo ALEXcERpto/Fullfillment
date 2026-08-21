@@ -1,0 +1,40 @@
+name: "Enrichment Coverage Audit"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "real coverage %"
+        body: "{{first_name}}, most sales teams think their CRM data is 80%+ current. When we run the actual numbers, it's usually closer to 50%. Send me 50 contacts and I'll show you your real number, free. Worth it?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, quick gut check: do you actually know what % of {{company_name}}'s contact data is current right now? Most VPs Sales don't. I'll run a free audit on 50 contacts if useful."
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, the gap between believed and actual coverage is usually where pipeline quietly leaks. Free to check, takes me 5 minutes on your side. Want me to run it?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "5-minute favor"
+        body: "{{first_name}}, small ask. Send 50 contacts from {{company_name}}'s CRM and I'll run them through our waterfall, free, no call needed. You'll know your real coverage % either way. In?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Audit offer still stands whenever it's useful, no expiration. Appreciate the time either way."

@@ -1,0 +1,54 @@
+name: "Creative Use Case"
+angle: "creative-ideas"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "idea for {{company_name}}"
+        body: |
+          {{first_name}}, looked at {{company_name}}'s case studies and had some ideas.
+
+          - One waterfall stack across all your client accounts instead of a point tool per client
+          - Claygent research packs your team can hand off in client onboarding week one
+          - Auto-sync qualified client-of-client accounts to ad audiences for warm-up
+
+          Wrote this without knowing your current stack. Any of these useful?
+      - label: B
+        subject: "{{company_name}} + Clay"
+        body: |
+          {{first_name}}, poked around {{company_name}}'s site. A few ideas given the range of industries you work across.
+
+          - Shared enrichment stack across client accounts, not per-client point tools
+          - Claygent dossiers your team can reuse in pitches
+          - Usage-based pricing that scales with client count, not per-seat
+
+          Worth exploring?
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, one more idea: since you work across multiple industries, a single flexible waterfall covers that range better than industry-specific point tools would. Useful?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "case study"
+        body: "{{first_name}}, quick story. Rippling doubled cold-email performance moving to a multi-source waterfall. Same setup works whether you're running it in-house or across client accounts. Worth a chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Happy to send the Rippling writeup whenever useful, no pressure."

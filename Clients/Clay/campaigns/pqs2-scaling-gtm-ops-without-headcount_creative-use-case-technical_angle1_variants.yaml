@@ -1,0 +1,54 @@
+name: "Creative Use Case (Technical)"
+angle: "creative-ideas"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "idea for {{company_name}}"
+        body: |
+          {{first_name}}, poked around {{company_name}}'s API docs and had some ideas.
+
+          - Pipe your signup/usage events into our waterfall via API for auto-enrichment on new leads
+          - Run Claygent as an MCP tool inside your own agent stack for account research
+          - Script your enrichment logic via CLI instead of a UI you have to babysit
+
+          Wrote this without knowing your current setup. Any of these useful?
+      - label: B
+        subject: "{{company_name}} GTM infra"
+        body: |
+          {{first_name}}, our platform ships as an API, CLI, and MCP server, no UI required. Given {{company_name}}'s stack, figured a few of these might fit.
+
+          - API-first enrichment on your signup pipeline
+          - Claygent via MCP for agent-native account research
+          - CLI scripting for recurring enrichment jobs
+
+          Worth a look?
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, one more: since you're likely already building with agents, our MCP server means no context-switching, Claygent just runs inside your existing stack. Useful?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "case study"
+        body: "{{first_name}}, quick story. OpenAI moved from single-source to multi-source enrichment and went 40% to 80% coverage. Given what {{company_name}} builds, figured this might be directly relevant. Worth a chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Docs link is always open if useful later: happy to send."

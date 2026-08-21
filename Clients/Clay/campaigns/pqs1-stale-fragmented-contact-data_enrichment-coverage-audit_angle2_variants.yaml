@@ -1,0 +1,40 @@
+name: "Enrichment Coverage Audit"
+angle: "billboard-whole-offer"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "free coverage audit"
+        body: "{{first_name}}, send me 50 contacts from {{company_name}}'s CRM. I'll run them through a 200+ provider waterfall and send back your real enrichment coverage %, free, no call needed. Want it?"
+      - label: B
+        subject: "50 contacts"
+        body: "{{first_name}}, free offer: send 50 contacts, get your actual data coverage % back within a day. No pitch attached. Useful?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, this one's genuinely free, no strings. 50 contacts in, a coverage report out. Want me to run it this week?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "still open"
+        body: "{{first_name}}, the free coverage audit offer's still open if useful. Takes you 2 minutes to send the list, takes me the rest. Want it?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note from me. If this isn't useful right now, no worries. If it ever is, just reply and I'll run it."

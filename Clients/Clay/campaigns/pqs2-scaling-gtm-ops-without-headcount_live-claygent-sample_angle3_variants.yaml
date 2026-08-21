@@ -1,0 +1,40 @@
+name: "Live Claygent Sample"
+angle: "ai-generic"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "{{company_name}} account research"
+        body: "{{first_name}}, since {{company_name}} builds {{ai_product_type}}, your GTM team likely needs deep account context fast. I'll run 10 of your target accounts through Claygent free. Want the samples?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, noticed {{ai_company_mission}} is the focus at {{company_name}}. So your team spends less time researching, I'll run Claygent on 10 accounts free. In?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, teams building {{ai_product_type}} usually need account research that scales without a dedicated researcher. Want to see Claygent's output on 10 of your accounts?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "worth trying"
+        body: "{{first_name}}, given what {{company_name}} builds, this sample would show exactly what Claygent finds on your actual target list. Want it?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last email. Offer stands whenever useful."

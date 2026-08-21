@@ -1,0 +1,40 @@
+name: "OpenAI/Anthropic Proof Point"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "{{company_name}} enrichment coverage"
+        body: "{{first_name}}, most AI-native teams I talk to are running single-source enrichment without realizing how much it's costing them. OpenAI was at 40% coverage before switching to a waterfall, now at 80%. Where's {{company_name}} at?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, guessing {{company_name}}'s enrichment setup looks like OpenAI's did pre-waterfall, single source, decent but not great coverage. Worth comparing notes?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, from my experience most GTM Engineers inherit a single-source setup and don't realize the ceiling until they measure it. Anthropic tripled coverage just by adding sources. Worth checking where {{company_name}} stands?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "40% to 80%"
+        body: "{{first_name}}, quick story. OpenAI went from 40% to 80% enrichment coverage moving to a multi-source waterfall. Given what {{company_name}} builds, figured this was worth flagging. Worth a chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Happy to send the OpenAI/Anthropic breakdown whenever useful, no pressure."

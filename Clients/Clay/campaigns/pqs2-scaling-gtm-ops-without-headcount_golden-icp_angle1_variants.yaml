@@ -1,0 +1,40 @@
+name: "Golden ICP"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "{{company_name}} tooling"
+        body: "{{first_name}}, saw {{company_name}}'s engineering blog post on {{internal_tool_post}}. Sounds like exactly the kind of internal tooling pain a GTM waterfall replaces without the maintenance burden. Worth comparing notes?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, noticed {{company_name}} has a Head of Growth but no dedicated GTM Engineer yet. Most teams your size are either about to hire one or looking to skip that hire with the right infra. Which camp are you in?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, from my experience post-raise teams like {{company_name}} scale GTM demands faster than they can hire for it. Worth seeing what a waterfall would offload before the next hire?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "case study"
+        body: "{{first_name}}, quick story. OpenAI hit the same build-vs-buy wall and went from 40% to 80% enrichment coverage moving to a waterfall instead of building one. Worth a chat given {{company_name}}'s stage?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Happy to send the breakdown whenever useful, no pressure."

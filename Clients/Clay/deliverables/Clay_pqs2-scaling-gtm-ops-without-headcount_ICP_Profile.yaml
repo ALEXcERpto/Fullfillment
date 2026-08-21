@@ -1,0 +1,31 @@
+client_company: Clay
+icp_name: "Scaling GTM Ops Without 1:1 Headcount — GTM Engineers"
+selected_from:
+  pqs: "PQS 2 — Scaling GTM ops without scaling headcount 1:1"
+  persona: "GTM Engineer"
+  segment: "AI/ML & Foundation Model companies"
+selected_at: 2026-08-20
+
+persona:
+  primary_title: "GTM Engineer"
+  title_synonyms: ["RevOps Engineer", "Growth Engineer", "Marketing Automation Engineer", "Head of GTM Systems"]
+  message_angle: "Build GTM infrastructure once, not a new script for every scaling problem."
+
+hard_filters:  # must match — a candidate missing any of these is not a fit
+  job_titles: ["GTM Engineer", "RevOps Engineer", "Growth Engineer", "Marketing Automation Engineer", "Head of GTM Systems"]
+  industries_in: ["Software Development", "Technology, Information and Internet"]  # closest Prospeo match — no distinct "Artificial Intelligence" category exists in the taxonomy; approximation noted per directive edge case
+  industries_out: []
+  headcount_min: 20
+  headcount_max: 500  # AI/ML companies in this research skew younger/smaller than the broader B2B SaaS segment
+  countries: ["US", "CA", "GB"]
+  states: []
+  excluded_domains: ["apollo.io", "zoominfo.com", "cognism.com", "hubspot.com", "lusha.com", "persana.ai", "ocean.io", "warmly.ai", "phantombuster.com"]
+
+soft_preferences:  # nice-to-have — record but never filter on these
+  triggers: ["recent_fundraise", "rapid_headcount_growth", "new_hire_gtm_or_revops_lead", "tech_installed:clay_competitor"]
+  revenue_band: "pre-revenue to $50M ARR — this segment is defined more by growth velocity than current ARR"
+  personas_to_prioritize: ["GTM Engineer over Head of Growth when the company has already hired a dedicated technical GTM role — signals higher infrastructure spend readiness"]
+
+legal:
+  banned_words: []
+  regulated_industry: false

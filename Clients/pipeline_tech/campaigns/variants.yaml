@@ -1,0 +1,76 @@
+name: "Direct Case-Study Pitch (Eden Studio) - Landscape & Facilities SaaS VP Sales"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "53 meetings, 50 days"
+        body: |
+          {{first_name}}, we got Eden Studio 53 meetings in 50 days building their outbound system from scratch, in your exact category.
+
+          Email, calling, account scoring, market mapping. All built from zero for a landscape tech company with no repeatable pipeline before we started.
+
+          Want to see how we built it?
+      - label: B
+        subject: "landscape pipeline"
+        body: |
+          {{first_name}}, is pipeline coverage predictable for {{company_name}} these days, or still catch as catch can?
+
+          We built Eden Studio's outbound system from scratch, same category as you, and got them 53 meetings in 50 days. Email, calling, account scoring, market mapping, all running end to end.
+
+          Worth a look?
+      - label: C
+        subject: "question for {{first_name}}"
+        body: |
+          {{first_name}}, quick one. Eden Studio had no repeatable pipeline motion before we came in, same category you're in.
+
+          53 meetings in 50 days later, they had email, calling, account scoring, and market mapping all running end to end, built from zero.
+
+          Is that on your radar for {{company_name}} too?
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: |
+          {{first_name}}, from my experience, most leaders running pipeline at landscape and facilities SaaS companies are either doing outbound manually or not doing it at all.
+
+          Building a repeatable motion from scratch usually means months of hiring and ramp.
+
+          We've built that exact system, email, calling, account scoring, market mapping, for 100+ B2B brands already.
+
+          Is building that motion on your radar?
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "landscape tech case study"
+        body: |
+          {{first_name}}, quick story.
+
+          Eden Studio had no outbound system at all. No email cadence, no calling motion, no account scoring, nothing running.
+
+          We built all four in one sprint and got them 53 meetings in 50 days.
+
+          Given what {{company_name}} does, figured this might be relevant. Worth a quick look?
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: |
+          {{first_name}}, closing the loop here.
+
+          If outbound isn't a priority at the moment, happy to still run a deliverability check on your sending domain. Takes 5 minutes and I'll send the report either way.
+
+          Want it?

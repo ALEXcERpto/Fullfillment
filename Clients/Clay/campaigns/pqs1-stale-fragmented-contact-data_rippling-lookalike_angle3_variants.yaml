@@ -1,0 +1,40 @@
+name: "Rippling Lookalike"
+angle: "ai-generic"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "{{company_name}} + Rippling"
+        body: "{{first_name}}, noticed {{company_name}} sells to {{ai_customer_type}}, similar motion to Rippling pre-2x cold-email lift. Specifically, it looks like your team could see the same jump from one waterfall instead of a single source. Worth exploring?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, {{company_name}}'s focus on {{ai_company_mission}} reminds me of Rippling before they fixed their data setup and doubled cold-email performance. Worth comparing?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, teams selling to {{ai_customer_type}} at {{company_name}}'s stage usually hit the same data-coverage wall Rippling did. Want the specific breakdown of what they changed?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "2x case study"
+        body: "{{first_name}}, given what {{company_name}} does, figured the Rippling story might be directly relevant. Doubled cold-email performance off one change. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Rippling breakdown available whenever useful, no pressure either way."

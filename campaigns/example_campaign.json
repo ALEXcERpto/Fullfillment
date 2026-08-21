@@ -1,0 +1,31 @@
+{
+  "campaign_name": "example_campaign",
+  "description": "Template — copy and rename for each campaign",
+  "channel": "email",
+  "sending_account": "your@domain.com",
+  "daily_limit": 50,
+  "sequence": [
+    {
+      "step": 1,
+      "delay_days": 0,
+      "subject": "Quick question about {{company_name}}",
+      "body": "Hi {{first_name}},\n\nI noticed {{personalization_line}}.\n\nWould love to share how we help companies like {{company_name}} with [value prop].\n\nWorth a quick chat?\n\n[Your name]"
+    },
+    {
+      "step": 2,
+      "delay_days": 3,
+      "subject": "Re: Quick question about {{company_name}}",
+      "body": "Hi {{first_name}},\n\nJust bumping this up — did my last message get lost?\n\nHappy to share a quick case study relevant to {{company_name}}.\n\n[Your name]"
+    },
+    {
+      "step": 3,
+      "delay_days": 7,
+      "subject": "Last note",
+      "body": "Hi {{first_name}},\n\nI'll leave it here — if timing changes, feel free to reach out.\n\nBest,\n[Your name]"
+    }
+  ],
+  "variables": {
+    "required": ["first_name", "company_name", "email"],
+    "optional": ["personalization_line", "title"]
+  }
+}

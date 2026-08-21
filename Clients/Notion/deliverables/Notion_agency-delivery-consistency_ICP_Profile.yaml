@@ -1,0 +1,31 @@
+client_company: Notion
+icp_name: "Agency Delivery Consistency"
+selected_from:
+  pqs: "PQS-3: Agency Delivery Consistency"
+  persona: "Agency Owner / Head of Ops"
+  segment: "Marketing/creative agencies"
+selected_at: 2026-08-21
+
+persona:
+  primary_title: "Agency Owner"
+  title_synonyms: ["Founder", "Managing Director", "Head of Ops", "Account Director", "Creative Director"]
+  message_angle: "Look as organized to clients as you are talented"
+
+hard_filters:  # must match — a candidate missing any of these is not a fit
+  job_titles: ["Agency Owner", "Founder", "Managing Director", "Head of Ops", "Account Director"]
+  industries_in: ["Marketing and Advertising", "Design"]
+  industries_out: []
+  headcount_min: 5
+  headcount_max: 50
+  countries: ["US", "CA", "GB"]
+  states: []
+  excluded_domains: ["notion.so", "coda.io", "clickup.com", "asana.com", "monday.com"]
+
+soft_preferences:  # nice-to-have — record but never filter on these
+  triggers: ["new_hire_in_role", "tech_installed:asana", "tech_installed:monday.com"]
+  revenue_band: "unspecified — agency scale proxy is headcount"
+  personas_to_prioritize: ["Owner/Founder over Account Director at <15 headcount", "Head of Ops at 15-50 headcount"]
+
+legal:
+  banned_words: []
+  regulated_industry: false

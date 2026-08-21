@@ -1,0 +1,54 @@
+name: "Creative Use Case"
+angle: "creative-ideas"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "idea for {{company_name}}"
+        body: |
+          {{first_name}}, I had an idea for {{company_name}}.
+
+          - Run a waterfall on your target-account list so reps stop hitting dead contacts
+          - Have Claygent pre-research each account before outbound so reps open with real context
+          - Sync your best-fit accounts straight to LinkedIn/Meta ads for warm-up before the first email
+
+          Wrote this without knowing your current bottlenecks. Any of these interesting?
+      - label: B
+        subject: "{{company_name}} + Clay"
+        body: |
+          {{first_name}}, poked around {{company_name}}'s site and had a few ideas.
+
+          - Waterfall enrichment on your current CRM to close data gaps
+          - Claygent research pass on your top 20 target accounts
+          - Auto-sync qualified accounts to ad audiences
+
+          Worth exploring any of these?
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, one more idea I didn't mention: Sequencer can run the outbound once accounts are enriched, so the whole thing runs end to end without a separate tool. Useful?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "case study"
+        body: "{{first_name}}, quick story. Rippling used the same enrichment-plus-outreach setup and doubled cold-email performance. Figured it might apply given what {{company_name}} does. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. If none of the ideas land right now, happy to send the Rippling writeup instead. Useful?"

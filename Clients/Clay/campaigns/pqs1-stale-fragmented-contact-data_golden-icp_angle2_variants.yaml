@@ -1,0 +1,40 @@
+name: "Golden ICP"
+angle: "billboard-whole-offer"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "pipeline coverage"
+        body: "{{first_name}}, most VPs Sales lose pipeline coverage to stale, single-source contact data long before they lose it to a bad quarter. We run one waterfall across 200+ providers so your list stays current. Worth 5 minutes?"
+      - label: B
+        subject: "stale data"
+        body: "{{first_name}}, stale data quietly caps pipeline coverage. We replace point-tool stacks with one waterfall across 200+ sources, always current. Rippling doubled their cold-email performance this way. Want the breakdown?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, we've attributed real pipeline-coverage lift just from moving teams off single-source data. No new headcount required. Worth a look at what it'd add for {{company_name}}?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "Rippling case study"
+        body: "{{first_name}}, quick story. Rippling was running outbound off a single data source. We layered in a waterfall across 200+ providers and they doubled YoY cold-email performance. Figured this might be relevant given what {{company_name}} does. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note from me. If now's not the time, we have a free coverage audit that takes 5 minutes either way. Want it sent over?"

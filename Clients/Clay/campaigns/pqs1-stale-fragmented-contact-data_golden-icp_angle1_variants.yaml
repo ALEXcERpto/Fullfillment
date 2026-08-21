@@ -1,0 +1,40 @@
+name: "Golden ICP"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "hiring signal"
+        body: "{{first_name}}, saw {{company_name}} posted {{open_roles_count}} SDR roles while running on {{stack_data}}. New reps ramp slower on stale lists than headcount alone explains. We run a live waterfall across 200+ sources instead of one. Worth a look before they start?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, {{company_name}}'s hiring SDRs and still on {{stack_data}} alone. Most teams add a second source before a third rep, not after. We do it as one waterfall, not a stitched stack. Is this on your radar?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, from my experience most VPs Sales at Series B+ are focused on pipeline coverage, not tool count. If coverage is under 3x right now, the fastest fix is usually data, not more reps. Is that the gap?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, when you took over at {{company_name}}, did you inherit a single-source data setup? If so, we might help. We run enrichment across 200+ providers as one waterfall since day one for teams like Rippling. Worth exploring?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. If data quality isn't your call, who handles the sales tool stack at {{company_name}}? Happy to loop them in instead. Either way, appreciate the time."

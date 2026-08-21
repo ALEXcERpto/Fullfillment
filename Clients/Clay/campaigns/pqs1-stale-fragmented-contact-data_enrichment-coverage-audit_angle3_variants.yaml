@@ -1,0 +1,40 @@
+name: "Enrichment Coverage Audit"
+angle: "ai-generic"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "{{company_name}} data coverage"
+        body: "{{first_name}}, since {{company_name}} sells to {{ai_customer_type}}, your reps likely lean hard on accurate contact data to reach them. I'll run a free coverage audit on 50 of your contacts if useful. Want it?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, noticed {{company_name}}'s focus is {{ai_company_mission}}. So you can spend less time wondering about data quality, I'll audit 50 of your contacts free. In?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, teams selling to {{ai_customer_type}} usually find their real coverage number is lower than expected. Free to check for {{company_name}}, want me to run it?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "worth checking"
+        body: "{{first_name}}, given what {{company_name}} does, I'd guess data coverage matters more than most teams realize. Free audit, 50 contacts, no call. Want it?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last email. Offer stands whenever useful. Appreciate the time."

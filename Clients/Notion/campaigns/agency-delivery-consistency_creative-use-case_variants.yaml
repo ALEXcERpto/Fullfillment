@@ -1,0 +1,61 @@
+name: "Creative Use Case"
+angle: "billboard-client-ready"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "client-ready"
+        body: |
+          {{first_name}}, most agencies look sharp to clients on the outside and chaotic on the inside.
+
+          Status lives in someone's inbox, onboarding is different for every account manager, and clients notice the gap eventually.
+
+          I put together a client tracker template for agencies your size, one place for status and onboarding.
+
+          Want me to send it over?
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: |
+          {{first_name}}, from my experience, most agencies are paying for a task tool plus a shared drive plus a doc tool to do what one workspace can.
+
+          At agency margins, that adds up fast across every seat.
+
+          Happy to send the same client tracker template, no setup required on your end.
+
+          Worth a look?
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "question for {{first_name}}"
+        body: |
+          {{first_name}}, when a client asks for a status update, does someone have to go dig for it, or is it already written down?
+
+          That's usually the moment agencies decide to standardize how client work gets tracked.
+
+          Worth exploring?
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: |
+          {{first_name}}, last note from me.
+
+          If this isn't a priority right this moment, I still have the client tracker template ready whenever it is, status and onboarding in one link.
+
+          Want me to send it over anyway?

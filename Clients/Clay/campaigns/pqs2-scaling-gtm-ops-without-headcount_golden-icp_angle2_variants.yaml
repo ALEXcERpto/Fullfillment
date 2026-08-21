@@ -1,0 +1,40 @@
+name: "Golden ICP"
+angle: "billboard-whole-offer"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "build vs buy"
+        body: "{{first_name}}, most funded, technical teams your size eventually build their own GTM data pipeline. We ship the same thing as an API/CLI/MCP, no build required. Want to compare?"
+      - label: B
+        subject: "{{company_name}} GTM infra"
+        body: "{{first_name}}, skip the GTM Engineer hire, or make their first month easier. Either way, our waterfall + Claygent covers what they'd build from scratch. Worth a look?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, the build-vs-buy math usually favors buy once you count maintenance time. Want the specific comparison for {{company_name}}?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "still relevant?"
+        body: "{{first_name}}, the build-vs-buy comparison still stands if useful. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last email from me. Comparison available whenever useful."

@@ -1,0 +1,31 @@
+client_company: Notion
+icp_name: "Scaling Without Process Debt"
+selected_from:
+  pqs: "PQS-1: Scaling Without Process Debt"
+  persona: "Founder / Head of Ops"
+  segment: "SaaS startups (seed-Series B)"
+selected_at: 2026-08-21
+
+persona:
+  primary_title: "Founder"
+  title_synonyms: ["Co-founder", "CEO", "Head of Ops", "Director of Operations", "Engineering Manager"]
+  message_angle: "Get out of being the human wiki before your next 10 hires"
+
+hard_filters:  # must match — a candidate missing any of these is not a fit
+  job_titles: ["Founder", "Co-founder", "CEO", "Head of Ops", "Director of Operations", "Engineering Manager"]
+  industries_in: ["Computer Software", "Internet"]
+  industries_out: []
+  headcount_min: 5
+  headcount_max: 100
+  countries: ["US", "CA", "GB"]
+  states: []
+  excluded_domains: ["notion.so", "coda.io", "clickup.com", "atlassian.com"]
+
+soft_preferences:  # nice-to-have — record but never filter on these
+  triggers: ["recent_fundraise", "new_hire_in_role", "tech_installed:slack"]
+  revenue_band: "seed-Series B (unspecified ARR)"
+  personas_to_prioritize: ["Founder/CEO over Ops hire at <15 headcount", "first dedicated Ops hire at 15-100 headcount"]
+
+legal:
+  banned_words: []
+  regulated_industry: false

@@ -1,0 +1,40 @@
+name: "OpenAI/Anthropic Proof Point"
+angle: "ai-generic"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, noticed {{company_name}} builds {{ai_product_type}}, similar category to OpenAI pre-waterfall. Specifically, the same 40%-to-80% coverage jump likely applies. Worth exploring?"
+      - label: B
+        subject: "{{company_name}} + OpenAI"
+        body: "{{first_name}}, {{company_name}}'s focus on {{ai_company_mission}} reminds me of Anthropic before they tripled inbound coverage. Worth comparing?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, teams building {{ai_product_type}} at {{company_name}}'s stage usually hit the same single-source ceiling OpenAI did. Want the specific breakdown of what changed for them?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "coverage jump"
+        body: "{{first_name}}, given what {{company_name}} builds, the OpenAI/Anthropic coverage jump might be directly relevant. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Breakdown available whenever useful, no pressure either way."

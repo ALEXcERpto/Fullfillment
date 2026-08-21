@@ -1,0 +1,40 @@
+name: "Rippling Lookalike"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "{{company_name}} outbound"
+        body: "{{first_name}}, {{company_name}} looks a lot like Rippling at their Series B stage. Same motion, similar team size. They doubled cold-email performance moving off single-source data. Guessing that's a live question for you too?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, saw {{company_name}}'s SDR team size looks close to where Rippling was pre-2x cold-email lift. Curious if data coverage is the current bottleneck for you too?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, from my experience teams at {{company_name}}'s stage hit the same wall Rippling did: one data source covers maybe half the list. Worth comparing notes on what fixed it for them?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "Rippling case study"
+        body: "{{first_name}}, quick story. Rippling was single-sourced on outbound data, layered in a waterfall across 200+ providers, doubled YoY cold-email performance. {{company_name}} looks close to that same stage. Worth a look?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. If timing's off, no worries, happy to send the Rippling breakdown whenever useful."

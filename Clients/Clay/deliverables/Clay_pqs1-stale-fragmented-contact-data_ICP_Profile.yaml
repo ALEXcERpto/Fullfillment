@@ -1,0 +1,31 @@
+client_company: Clay
+icp_name: "Stale/Fragmented Contact Data — Outbound Sales Leaders"
+selected_from:
+  pqs: "PQS 1 — Outbound teams drowning in stale/fragmented contact data"
+  persona: "VP of Sales / Head of Sales"
+  segment: "B2B SaaS — Sales-led (Series A–D)"
+selected_at: 2026-08-20
+
+persona:
+  primary_title: "VP of Sales"
+  title_synonyms: ["Head of Sales", "VP of Revenue", "Chief Revenue Officer", "VP Business Development"]
+  message_angle: "Stop losing pipeline coverage to stale data — one waterfall, always-current."
+
+hard_filters:  # must match — a candidate missing any of these is not a fit
+  job_titles: ["VP of Sales", "Head of Sales", "VP of Revenue", "Chief Revenue Officer", "VP Business Development"]
+  industries_in: ["Software Development", "Technology, Information and Internet"]  # closest Prospeo taxonomy match for "B2B SaaS" — no exact "SaaS" entry exists (see prospeo-industries.md common-mistakes table)
+  industries_out: []
+  headcount_min: 50
+  headcount_max: 1000  # proxy for Series A–D stage; wide range deliberately — see soft_preferences for the tighter revenue-stage signal
+  countries: ["US", "CA", "GB"]
+  states: []
+  excluded_domains: ["apollo.io", "zoominfo.com", "cognism.com", "hubspot.com", "lusha.com", "persana.ai", "ocean.io", "warmly.ai", "phantombuster.com"]  # direct/adjacent competitors identified in market research
+
+soft_preferences:  # nice-to-have — record but never filter on these
+  triggers: ["recent_fundraise", "new_hire_vp_sales", "new_hire_head_of_revops", "missed_pipeline_coverage_signal"]
+  revenue_band: "$5-100M ARR (Series A-D)"
+  personas_to_prioritize: ["VP of Sales over Head of Sales at companies under 150 headcount, where the VP is closer to the day-to-day pipeline problem"]
+
+legal:
+  banned_words: []  # no lead-magnet/campaign-copywriting pass run yet
+  regulated_industry: false

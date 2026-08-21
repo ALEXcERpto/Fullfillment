@@ -1,0 +1,61 @@
+name: "Creative Use Case"
+angle: "billboard-human-wiki"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "human wiki"
+        body: |
+          {{first_name}}, most founders end up as the only person who knows where anything lives once the team passes 10-15 people.
+
+          Every hire adds another person asking you where the doc is instead of finding it themselves.
+
+          I put together a starter workspace for teams your size, onboarding wiki and eng docs, all in one place.
+
+          Want me to send it over?
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: |
+          {{first_name}}, from my experience, most early teams are paying for three or four tools to do what one workspace can.
+
+          Docs in one place, tasks in another, notes somewhere else, nobody remembers which.
+
+          Happy to send the same starter workspace, template included, no setup required on your end.
+
+          Worth a look?
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "question for {{first_name}}"
+        body: |
+          {{first_name}}, when you bring on your next hire, will they find anything without asking around all week?
+
+          That's usually the moment teams decide to put everything in one place instead of five.
+
+          Worth exploring?
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: |
+          {{first_name}}, last note from me.
+
+          If workspace setup isn't a priority right this moment, I still have the starter template ready whenever it is, onboarding wiki, eng docs, all in one link.
+
+          Want me to send it over anyway?

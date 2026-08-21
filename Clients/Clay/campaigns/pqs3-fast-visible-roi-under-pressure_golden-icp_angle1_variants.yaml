@@ -1,0 +1,40 @@
+name: "Golden ICP"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "congrats on {{new_client}}"
+        body: "{{first_name}}, congrats on landing {{new_client}}. First 30 days usually decide the renewal. Want a stack that shows results that fast instead of month two?"
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, saw {{company_name}} has an Automation Lead on the team, that's usually the person building client workflows by hand. Want to see what they could offload?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, from my experience agencies with case studies across as many industries as {{company_name}}'s need one flexible stack, not a point tool per client. Worth a look?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "case study"
+        body: "{{first_name}}, quick story. Rippling doubled cold-email performance with one waterfall change. Given the new {{new_client}} account, figured fast proof might matter right now. Worth a chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Happy to send the breakdown whenever useful, no pressure."

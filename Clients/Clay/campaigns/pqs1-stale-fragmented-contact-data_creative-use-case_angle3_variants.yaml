@@ -1,0 +1,40 @@
+name: "Creative Use Case"
+angle: "ai-generic"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, noticed {{company_name}} sells to {{ai_customer_type}}. Specifically, a waterfall + Claygent research pass would help your reps reach them with real context instead of guesswork. Worth exploring?"
+      - label: B
+        subject: "{{company_name}} idea"
+        body: "{{first_name}}, since {{ai_company_mission}} is the focus at {{company_name}}, so your reps can focus on selling instead of researching, we'd run enrichment + account research for you. Worth a look?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, teams selling to {{ai_customer_type}} usually get the fastest lift from combining enrichment with AI account research, not either alone. Want the specific setup we'd recommend for {{company_name}}?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "Rippling example"
+        body: "{{first_name}}, given what {{company_name}} does, the Rippling story (2x cold-email lift from one change) might be directly relevant. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last email. Ideas still stand whenever useful, no pressure."

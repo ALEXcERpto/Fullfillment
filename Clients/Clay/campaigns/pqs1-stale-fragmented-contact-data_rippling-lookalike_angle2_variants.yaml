@@ -1,0 +1,40 @@
+name: "Rippling Lookalike"
+angle: "billboard-whole-offer"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "2x cold email"
+        body: "{{first_name}}, we helped Rippling double their YoY cold-email performance by fixing their data waterfall. {{company_name}} is at a similar stage. Want the breakdown of what changed?"
+      - label: B
+        subject: "Rippling"
+        body: "{{first_name}}, Rippling 2x'd cold-email performance after we fixed their data setup. Same playbook likely applies to {{company_name}}. Worth 5 minutes?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, the fix wasn't more reps, it was one waterfall across 200+ providers instead of a single source. Want to see how it maps to {{company_name}}'s setup?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "still relevant?"
+        body: "{{first_name}}, the Rippling comparison still stands if useful. Happy to walk through what specifically changed for them. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last email from me. If cold-email performance isn't a current priority, no worries. Appreciate the time."

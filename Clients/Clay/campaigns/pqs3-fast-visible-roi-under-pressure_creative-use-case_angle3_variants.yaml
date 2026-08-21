@@ -1,0 +1,40 @@
+name: "Creative Use Case"
+angle: "ai-generic"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, noticed {{company_name}}'s case studies span {{ai_customer_type}}. Specifically, one flexible waterfall would cover that range better than per-client point tools. Worth exploring?"
+      - label: B
+        subject: "{{company_name}} clients"
+        body: "{{first_name}}, since {{company_name}} serves {{ai_customer_type}}, so your delivery team spends less time on manual setup per client, one shared stack would help. Worth a look?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, agencies serving {{ai_customer_type}} across multiple industries usually find one flexible waterfall beats managing point tools per client. Want the specific setup for {{company_name}}?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "worth a look"
+        body: "{{first_name}}, given the range of clients {{company_name}} serves, this setup might be directly relevant. Worth a quick chat?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Offer stands whenever useful, no pressure."

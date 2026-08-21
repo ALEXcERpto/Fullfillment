@@ -1,0 +1,40 @@
+name: "Creative Use Case"
+angle: "billboard-whole-offer"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "partner pricing"
+        body: "{{first_name}}, we power the client-facing GTM stack for agencies like {{company_name}}. Partner pricing available. Worth 15 minutes?"
+      - label: B
+        subject: "{{company_name}} stack"
+        body: "{{first_name}}, one waterfall, usable across every client account you run. Transparent pricing, no per-seat markup. Want the partner breakdown?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, most agencies your size are paying for 3-4 point tools across client accounts where one waterfall would do. Want the math?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "still open"
+        body: "{{first_name}}, the partner pricing conversation's still open if useful. Worth 15 minutes?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last email from me. Offer stands whenever useful."

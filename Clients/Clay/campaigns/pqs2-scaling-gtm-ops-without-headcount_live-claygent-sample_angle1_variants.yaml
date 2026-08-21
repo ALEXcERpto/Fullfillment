@@ -1,0 +1,40 @@
+name: "Live Claygent Sample"
+angle: "problem-sniffing"
+schedule:
+  timezone: America/New_York
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 30
+inbox_selection:
+  tag: active
+  count: 20
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: A
+        subject: "10 accounts, free"
+        body: "{{first_name}}, most GTM Engineers I talk to are manually researching target accounts or maintaining a fragile scraper for it. Give me 10 accounts and I'll have Claygent research them, free, see the output yourself."
+      - label: B
+        subject: "question for {{first_name}}"
+        body: "{{first_name}}, quick question: is account research still manual at {{company_name}}, or scripted and breaking half the time? Either way, happy to run 10 accounts through Claygent free."
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, this one's a real test, not a demo. Give me 10 real target accounts, get real dossiers back. Want to try it?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: A
+        subject: "still open"
+        body: "{{first_name}}, the free Claygent research offer's still open. 10 accounts in, sample dossiers out, no call needed. In?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: A
+        subject: ""
+        body: "{{first_name}}, last note. Offer stands whenever useful, no expiration."
